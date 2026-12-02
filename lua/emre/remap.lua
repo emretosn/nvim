@@ -53,9 +53,3 @@ function ToggleLineNumbers()
 end
 
 vim.keymap.set("n", "<leader>ln", ToggleLineNumbers, { desc = "Toggle relative line numbers" })
-
---vim.keymap.set("i", "{", "{}<Esc>ha")
---vim.keymap.set("i", "[", "[]<Esc>ha")
---vim.keymap.set("i", "(", "()<Esc>ha")
---vim.keymap.set("i", "\"", "\"\"<Esc>ha")
---vim.keymap.set("i", "'", "''<Esc>ha")
