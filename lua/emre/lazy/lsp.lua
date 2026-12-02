@@ -39,6 +39,12 @@ return {
             },
         })
 
+        vim.lsp.config('terraformls', {
+            on_attach = function(client)
+                client.server_capabilities.semanticTokensProvider = nil
+            end,
+        })
+
         vim.lsp.config('lua_ls', {
             settings = {
                 Lua = {
